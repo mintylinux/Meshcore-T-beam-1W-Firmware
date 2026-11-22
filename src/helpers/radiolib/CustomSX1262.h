@@ -12,6 +12,15 @@ class CustomSX1262 : public SX1262 {
   public:
     CustomSX1262(Module *mod) : SX1262(mod) { }
 
+  #ifdef SX126X_PA_RAMP_TIME
+    int16_t setOutputPower(int8_t power) override {
+      int16_t status = SX1262::setOutputPower(power);
+      if (status != RADIOLIB_ERR_NONE) return status;
+      // RadioLib resets the ramp to 200us whenever output power changes.
+      return setPaRampTime(SX126X_PA_RAMP_TIME);
+    }
+  #endif
+
   #ifdef RP2040_PLATFORM
     bool std_init(SPIClassRP2040* spi = NULL)
   #else

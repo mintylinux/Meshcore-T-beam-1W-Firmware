@@ -1,5 +1,21 @@
 # Changelog — T-Beam 1W SX1262 Firmware
 
+## v1.18.0 - Unreleased
+
+Based on MeshCore v1.18.0 (upstream release commit 81dbae59).
+
+### Changes
+- Integrated upstream 1.18.0 while retaining the custom `T_Beam_1W_SX1262_*` targets.
+- Preserved the upgrade guide's radio, display, GPS, 16MB flash, 2S battery, and temperature-only fan settings.
+- Applied the configured 1700µs PA ramp after every transmit-power change, including radio initialization.
+- Enabled RadioLib RF-switch control of the RX LNA on GPIO 21.
+- Kept the generic `esp32s3` Arduino variant despite upstream's new board definition.
+- Enabled the explicit USB companion interface required by upstream 1.18.0.
+- Passed the RTC to the updated GPS provider and supplied upstream's 2S UI battery limits.
+- Removed flash-mode/frequency overrides from T-Beam merged images, preserving bootloader headers.
+- Release packaging includes merged images, application-only images, and matching separate flash components for all four targets.
+- Hardware validation: all four targets tested successfully by the maintainer on 2026-11-22.
+
 ## v1.17.1 - 2026-08-28
 
 Based on MeshCore v1.17.1 (upstream main)

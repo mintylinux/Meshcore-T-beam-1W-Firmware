@@ -1,0 +1,137 @@
+{
+  "version": "v1.18.0",
+  "upstream_commit": "81dbae592ffad40b4212bc0b37e82b38da08f4bc",
+  "hardware_tested": true,
+  "hardware_test_date": "2026-11-22",
+  "hardware_test_notes": "Maintainer reported successful hardware testing of all four firmware targets.",
+  "targets": {
+    "Repeater": [
+      {
+        "file": "T-Beam-1W-Repeater-v1.18.0.bin",
+        "offset": "0x10000",
+        "size": 1191888,
+        "sha256": "06110d2b670c0ad2ba84ec74cf940bebeb06a25919594e150ac23190cd316ac4"
+      },
+      {
+        "file": "T-Beam-1W-Repeater-v1.18.0-merged.bin",
+        "offset": "0x0",
+        "size": 1257424,
+        "sha256": "db5a99525509cb0af830bbafb50a67635b9b848861885c7cff0e77350dedfd2c"
+      },
+      {
+        "file": "T-Beam-1W-Repeater-v1.18.0/bootloader.bin",
+        "offset": "0x0",
+        "size": 15104,
+        "sha256": "2a71d69b471e20c2bac7fb469f3c6a807b3ebee780e348e5889db0da849ca363"
+      },
+      {
+        "file": "T-Beam-1W-Repeater-v1.18.0/partitions.bin",
+        "offset": "0x8000",
+        "size": 3072,
+        "sha256": "bd0f7954aca2ef7d925ee21aaa1f3dc8822d1d6ce5cbbd26a135e5886bfff6ce"
+      },
+      {
+        "file": "T-Beam-1W-Repeater-v1.18.0/boot_app0.bin",
+        "offset": "0xe000",
+        "size": 8192,
+        "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+      }
+    ],
+    "RoomServer": [
+      {
+        "file": "T-Beam-1W-RoomServer-v1.18.0.bin",
+        "offset": "0x10000",
+        "size": 1178656,
+        "sha256": "808c5d5cad0490a6368c9f092ebbe816058a5c2f85df7ad1941ed7452a701038"
+      },
+      {
+        "file": "T-Beam-1W-RoomServer-v1.18.0-merged.bin",
+        "offset": "0x0",
+        "size": 1244192,
+        "sha256": "569d5d33a68bc990cec515d18ec5d53dcd27af875b153d5636c90b1ed5594436"
+      },
+      {
+        "file": "T-Beam-1W-RoomServer-v1.18.0/bootloader.bin",
+        "offset": "0x0",
+        "size": 15104,
+        "sha256": "2a71d69b471e20c2bac7fb469f3c6a807b3ebee780e348e5889db0da849ca363"
+      },
+      {
+        "file": "T-Beam-1W-RoomServer-v1.18.0/partitions.bin",
+        "offset": "0x8000",
+        "size": 3072,
+        "sha256": "bd0f7954aca2ef7d925ee21aaa1f3dc8822d1d6ce5cbbd26a135e5886bfff6ce"
+      },
+      {
+        "file": "T-Beam-1W-RoomServer-v1.18.0/boot_app0.bin",
+        "offset": "0xe000",
+        "size": 8192,
+        "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+      }
+    ],
+    "CompanionUSB": [
+      {
+        "file": "T-Beam-1W-CompanionUSB-v1.18.0.bin",
+        "offset": "0x10000",
+        "size": 666512,
+        "sha256": "da1d780580a5093b4b479894ef87e5d6b7c1c82d5c3d5c12a1789ed56b011ecd"
+      },
+      {
+        "file": "T-Beam-1W-CompanionUSB-v1.18.0-merged.bin",
+        "offset": "0x0",
+        "size": 732048,
+        "sha256": "40befc21f56290abba4ca351fa43ad04df6b78dc0a48d14fcb7b4d8d2aa80ca8"
+      },
+      {
+        "file": "T-Beam-1W-CompanionUSB-v1.18.0/bootloader.bin",
+        "offset": "0x0",
+        "size": 15104,
+        "sha256": "2a71d69b471e20c2bac7fb469f3c6a807b3ebee780e348e5889db0da849ca363"
+      },
+      {
+        "file": "T-Beam-1W-CompanionUSB-v1.18.0/partitions.bin",
+        "offset": "0x8000",
+        "size": 3072,
+        "sha256": "bd0f7954aca2ef7d925ee21aaa1f3dc8822d1d6ce5cbbd26a135e5886bfff6ce"
+      },
+      {
+        "file": "T-Beam-1W-CompanionUSB-v1.18.0/boot_app0.bin",
+        "offset": "0xe000",
+        "size": 8192,
+        "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+      }
+    ],
+    "CompanionBLE": [
+      {
+        "file": "T-Beam-1W-CompanionBLE-v1.18.0.bin",
+        "offset": "0x10000",
+        "size": 1291088,
+        "sha256": "9a32398885310ce31b7a05f216fda892c35dba882ee1d0e5aad7e91d8a01b1ee"
+      },
+      {
+        "file": "T-Beam-1W-CompanionBLE-v1.18.0-merged.bin",
+        "offset": "0x0",
+        "size": 1356624,
+        "sha256": "f242fd72b33b34069eb90ebf105034a6642adb0bd91929789dc734b5fc1d8dc6"
+      },
+      {
+        "file": "T-Beam-1W-CompanionBLE-v1.18.0/bootloader.bin",
+        "offset": "0x0",
+        "size": 15104,
+        "sha256": "2a71d69b471e20c2bac7fb469f3c6a807b3ebee780e348e5889db0da849ca363"
+      },
+      {
+        "file": "T-Beam-1W-CompanionBLE-v1.18.0/partitions.bin",
+        "offset": "0x8000",
+        "size": 3072,
+        "sha256": "bd0f7954aca2ef7d925ee21aaa1f3dc8822d1d6ce5cbbd26a135e5886bfff6ce"
+      },
+      {
+        "file": "T-Beam-1W-CompanionBLE-v1.18.0/boot_app0.bin",
+        "offset": "0xe000",
+        "size": 8192,
+        "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+      }
+    ]
+  }
+}
